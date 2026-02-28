@@ -64,11 +64,11 @@ export function TransactionList({ events, selectedId, onSelect }: TransactionLis
                     <span className={`text-xs font-bold ${statusColor(response.statusCode)}`}>
                       {response.statusCode}
                     </span>
+                    <span className="text-xs text-base-content/50 ml-auto shrink-0">
+                      {formatTime(evt.transaction.timestampMs)}
+                    </span>
                   </div>
                   <p className="text-sm font-medium truncate">{request.urlPath}</p>
-                  <p className="text-xs text-base-content/50 mt-0.5">
-                    {formatTime(evt.transaction.timestampMs)}
-                  </p>
                 </button>
               </li>
             );
