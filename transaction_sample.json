@@ -1,0 +1,118 @@
+{
+  "request":
+  {
+    "method": "get",
+    "urlPath": "/csirtdb",
+    "route": "/csirtdb",
+    "params":
+    []
+  ,
+    "query": "",
+    "queryParams":
+    {}
+  ,
+    "body": "",
+    "headers":
+    [
+      {
+        "key": "accept",
+        "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+      }
+    ,
+      {
+        "key": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      }
+    ,
+      {
+        "key": "accept-language",
+        "value": "en-US,en;q=0.9"
+      }
+    ,
+      {
+        "key": "cache-control",
+        "value": "max-age=0"
+      }
+    ,
+      {
+        "key": "connection",
+        "value": "keep-alive"
+      }
+    ,
+      {
+        "key": "host",
+        "value": "localhost:8001"
+      }
+    ,
+      {
+        "key": "sec-ch-ua",
+        "value": ""Not:A-Brand";v="99", "Microsoft Edge";v="145", "Chromium";v="145""
+      }
+    ,
+      {
+        "key": "sec-ch-ua-mobile",
+        "value": "?0"
+      }
+    ,
+      {
+        "key": "sec-ch-ua-platform",
+        "value": ""Windows""
+      }
+    ,
+      {
+        "key": "sec-fetch-dest",
+        "value": "document"
+      }
+    ,
+      {
+        "key": "sec-fetch-mode",
+        "value": "navigate"
+      }
+    ,
+      {
+        "key": "sec-fetch-site",
+        "value": "none"
+      }
+    ,
+      {
+        "key": "sec-fetch-user",
+        "value": "?1"
+      }
+    ,
+      {
+        "key": "upgrade-insecure-requests",
+        "value": "1"
+      }
+    ,
+      {
+        "key": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0"
+      }
+    ]
+  }
+,
+  "response":
+  {
+    "statusCode": 200,
+    "statusMessage": "OK",
+    "headers":
+    [
+      {
+        "key": "content-length",
+        "value": "16"
+      }
+    ,
+      {
+        "key": "content-type",
+        "value": "application/json; charset=utf-8"
+      }
+    ]
+  ,
+    "body": "{"status": "ok"}"
+  }
+,
+  "routeResponseUUID": "6bf304d1-b72c-4411-9b2b-b9c4170750f8",
+  "routeUUID": "d589c0f4-e204-49c9-a988-71babb261563",
+  "proxied": false,
+  "timestampMs": 1772287407507
+}
